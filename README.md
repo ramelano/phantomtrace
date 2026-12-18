@@ -38,3 +38,8 @@ Alternatif olarak kullanıcı kendi yetkili veri kaynağından aşağıdaki yap�
 ## Gizlilik
 
 Kişisel verileri public GitHub deposuna veya başka bir herkese açık alana yüklemeyin. Bu repository yalnızca uygulama kodunu içerir; gerçek snapshot dosyalarını Git’e eklemeyin.
+
+## İlgili sürümler
+
+- [PhantomTrace-v2](https://github.com/ramelano/PhantomTrace-v2): Tarayıcı konsol betiği ile veriyi toplayıp yerel Flask paneline gönderen sürüm.
+- [PhantomTrace-v2-android](https://github.com/ramelano/PhantomTrace-v2-android): Aynı işlevi telefonda, uygulama içinde sunan Android sürümü.
